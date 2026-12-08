@@ -4,6 +4,8 @@
 >
 > 每 6 小时自动从官方源同步最新原版安装包（保留 Anthropic / Google / OpenAI 原始数字签名，零修改），提供 GitHub Release 直链与中国大陆加速下载链接。
 
+[![Last Sync](https://img.shields.io/badge/Last_Sync-2026--12--08-2563EB)](#)
+[![Manifest CDN](https://img.shields.io/badge/Manifest-jsDelivr_CDN-0E7A8A)](https://fastly.jsdelivr.net/gh/youbai1995/ai-agent-mirrors@main/manifest.json)
 [![Companion App](https://img.shields.io/badge/Companion_App-WireLoom-D97757)](https://github.com/youbai1995/wireloom)
 
 ---
@@ -14,4 +16,46 @@
 
 ---
 
-*首次自动同步任务正在由 GitHub Actions 执行中，完成后本页将自动更新全平台最新安装包下载列表与 SHA-256 校验表……*
+## 📦 最新安装包下载列表（自动更新于 `2026-12-08`）
+
+### 1. Google Antigravity 桌面版 (`2.39.0`)
+| 平台 / 架构 | 文件名 | 版本 | 大小 | 下载链接（含大陆加速） | SHA-256 (前 16 位) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Windows x64 | `Antigravity-x64.exe` | `2.39.0` | 166.3 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-x64.exe) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-x64.exe) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-x64.exe) | `1ec24fc86139629d…` |
+| Windows ARM64 | `Antigravity-arm64.exe` | `2.39.0` | 157.1 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-arm64.exe) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-arm64.exe) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-arm64.exe) | `ed85d509d9b78ab5…` |
+| macOS Apple Silicon (M 系列) | `Antigravity-darwin-arm64.dmg` | `2.39.0` | 235.5 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-arm64.dmg) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-arm64.dmg) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-arm64.dmg) | `214f72fd8735ee60…` |
+| macOS Intel (x64) | `Antigravity-darwin-x64.dmg` | `2.39.0` | 244.0 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-x64.dmg) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-x64.dmg) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Antigravity-darwin-x64.dmg) | `3c43c4f975fdd5c4…` |
+
+### 2. Google Antigravity CLI (`agy` `1.5.26`)
+| 平台 / 架构 | 文件名 | 版本 | 大小 | 下载链接（含大陆加速） | SHA-256 (前 16 位) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Windows x64 | `agy_cli_windows_x64.zip` | `1.5.26` | 87.0 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_x64.zip) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_x64.zip) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_x64.zip) | `2459e2976aed4ff6…` |
+| Windows ARM64 | `agy_cli_windows_arm64.zip` | `1.5.26` | 80.6 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_arm64.zip) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_arm64.zip) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_windows_arm64.zip) | `004de1da197c23c6…` |
+| macOS Apple Silicon (arm64) | `agy_cli_mac_arm64.tar.gz` | `1.5.26` | 86.7 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_arm64.tar.gz) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_arm64.tar.gz) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_arm64.tar.gz) | `20149228cba6b4a0…` |
+| macOS Intel (x64) | `agy_cli_mac_x64.tar.gz` | `1.5.26` | 92.5 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_x64.tar.gz) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_x64.tar.gz) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_mac_x64.tar.gz) | `c2477381a9847050…` |
+| Linux x64 (glibc) | `agy_cli_linux_x64.tar.gz` | `1.5.26` | 104.2 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_x64.tar.gz) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_x64.tar.gz) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_x64.tar.gz) | `d89c1b6bdb55695f…` |
+| Linux ARM64 (glibc) | `agy_cli_linux_arm64.tar.gz` | `1.5.26` | 95.1 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_arm64.tar.gz) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_arm64.tar.gz) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/agy_cli_linux_arm64.tar.gz) | `75ce6c8443e8041a…` |
+
+### 3. Claude Desktop 官方桌面版
+| 平台 / 架构 | 文件名 | 版本 | 大小 | 下载链接（含大陆加速） | SHA-256 (前 16 位) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Windows x64 (MSIX) | `Claude-Desktop-win32-x64.msix` | `latest` | 307.8 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Claude-Desktop-win32-x64.msix) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Claude-Desktop-win32-x64.msix) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Claude-Desktop-win32-x64.msix) | `ba462ca52f1640a0…` |
+| macOS Universal (DMG) | `Claude-Desktop-darwin-universal.dmg` | - | - | 暂未同步 | - |
+
+### 4. OpenAI Codex Desktop 桌面版 (`26.1201.5006.0`)
+| 平台 / 架构 | 文件名 | 版本 | 大小 | 下载链接（含大陆加速） | SHA-256 (前 16 位) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Windows x64 (MSIX) | `Codex-Desktop-win32-x64.msix` | `26.1201.5006.0` | 694.1 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-win32-x64.msix) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-win32-x64.msix) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-win32-x64.msix) | `e0c287fb14ba1508…` |
+| macOS (DMG) | `Codex-Desktop-darwin.dmg` | `26.1201.5006.0` | 74.9 MB | [GitHub 原链](https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-darwin.dmg) · [国内加速 1](https://ghfast.top/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-darwin.dmg) · [国内加速 2](https://gh-proxy.com/https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261208-2.39.0-1.5.26/Codex-Desktop-darwin.dmg) | `49b33cadd2ec659b…` |
+
+---
+
+## 🔍 机器可读清单 (`manifest.json`)
+
+其它工具或脚本可直接通过以下 CDN 地址获取最新版本号、下载链接与完整 64 位 SHA-256 校验值：
+- **jsDelivr CDN（国内推荐）**：`https://fastly.jsdelivr.net/gh/youbai1995/ai-agent-mirrors@main/manifest.json`
+- **GitHub Raw**：`https://raw.githubusercontent.com/youbai1995/ai-agent-mirrors/main/manifest.json`
+
+## 🔒 安全声明
+
+本仓库完全由 [GitHub Actions](.github/workflows/sync.yml) 自动化脚本从 Google、Anthropic、OpenAI 官方分发端点拉取并原样上传，不做任何解包或重打包。所有安装包均保留原厂商数字签名（Windows Authenticode / macOS Developer ID），完整 SHA-256 详见 [`manifest.json`](manifest.json)。
