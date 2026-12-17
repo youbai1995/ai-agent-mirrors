@@ -1,82 +1,82 @@
 {
-  "tag": "sync-20261216-2.41.1-1.5.32",
-  "updated_at": "2026-12-16",
+  "tag": "sync-20261217-2.41.2-1.5.32",
+  "updated_at": "2026-12-17",
   "assets": {
     "Antigravity-arm64.exe": {
-      "version": "2.41.1",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Antigravity-arm64.exe",
-      "sha256": "53eb2b15062a7cbadc49f89f439746f0edb234ba7c3aa5a9ea841b67eef1ee38",
-      "size": 170560016
+      "version": "2.41.2",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Antigravity-arm64.exe",
+      "sha256": "c527306f2e978c9ba49bc6ec5e36b600b0c443ecdaeea888491788f46553e14e",
+      "size": 170564376
     },
     "Antigravity-darwin-arm64.dmg": {
-      "version": "2.41.1",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Antigravity-darwin-arm64.dmg",
-      "sha256": "24a9764c09b053d71d9c43239430dd12d8064550eb94d5cc29f4f8a2f239d3ea",
-      "size": 259583217
+      "version": "2.41.2",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Antigravity-darwin-arm64.dmg",
+      "sha256": "60356ef7daa07e826567e5f6e6e2408c51acc0d0bdfca0e70996095739382ae4",
+      "size": 259027038
     },
     "Antigravity-darwin-x64.dmg": {
-      "version": "2.41.1",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Antigravity-darwin-x64.dmg",
-      "sha256": "9e4a2c91712572055d7fe52c2bd591cc5d327b96656d2bdf104fe3ebcb2326b0",
-      "size": 265877282
+      "version": "2.41.2",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Antigravity-darwin-x64.dmg",
+      "sha256": "18c735daf23004de439f34e839d83bebf55139a1a8c7cabcfde39b96d5ec02cf",
+      "size": 265875758
     },
     "Antigravity-x64.exe": {
-      "version": "2.41.1",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Antigravity-x64.exe",
-      "sha256": "18a2027706dbf7f556fbfaea71ad50f1cc8cb9508d4b10d3b2ae698a9f8f053e",
-      "size": 188742048
+      "version": "2.41.2",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Antigravity-x64.exe",
+      "sha256": "bdb2ba1a905eb8d0bdbe0c3090e870ac64772328ada2dee5e16a51d43141e054",
+      "size": 188743552
     },
     "Claude-Desktop-win32-x64.msix": {
       "version": "latest",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Claude-Desktop-win32-x64.msix",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Claude-Desktop-win32-x64.msix",
       "sha256": "3c8053d0e383c0fe8453bab974ccada51574d22151bd7ef4ae696c8c12835e50",
       "size": 327588767
     },
     "Codex-Desktop-darwin.dmg": {
-      "version": "26.1212.4238.0",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Codex-Desktop-darwin.dmg",
+      "version": "26.1212.5555.0",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Codex-Desktop-darwin.dmg",
       "sha256": "49b33cadd2ec659b76352384f7ebd332a7ec7029663365a9f720f4a251d3b8d1",
       "size": 78575566
     },
     "Codex-Desktop-win32-x64.msix": {
-      "version": "26.1212.4238.0",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/Codex-Desktop-win32-x64.msix",
-      "sha256": "44aa7d35e7a6928e7f3a3a759a69848625e2742db0e32cb11a4a6eeb1bf2c317",
-      "size": 776539121
+      "version": "26.1212.5555.0",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/Codex-Desktop-win32-x64.msix",
+      "sha256": "f853968f4fcf54fe6cc72d693ca633fe8094de921d8fea47cff51d6234b31cce",
+      "size": 776572016
     },
     "agy_cli_linux_arm64.tar.gz": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_linux_arm64.tar.gz",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_linux_arm64.tar.gz",
       "sha256": "81645d3773b58e47a172b714110cc86ac98ff3533d60bd6169b736234817fa32",
       "size": 115834273
     },
     "agy_cli_linux_x64.tar.gz": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_linux_x64.tar.gz",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_linux_x64.tar.gz",
       "sha256": "e27ebe5049e0dd31d5d7340ac02375e15cacc892e879050343ad2446ffb35a5b",
       "size": 126349382
     },
     "agy_cli_mac_arm64.tar.gz": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_mac_arm64.tar.gz",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_mac_arm64.tar.gz",
       "sha256": "635d63a0ef40890a9f5ed2079278925e3de568ae543e777309ead23b33699c82",
       "size": 102872311
     },
     "agy_cli_mac_x64.tar.gz": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_mac_x64.tar.gz",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_mac_x64.tar.gz",
       "sha256": "788ffe1d0044d2b927a3764d51abbc60d2a03cb45882489d4f149dfd473db992",
       "size": 110043302
     },
     "agy_cli_windows_arm64.zip": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_windows_arm64.zip",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_windows_arm64.zip",
       "sha256": "2102d0d577daaca600eefbd28b1f79e72f042715116384faecedc5bf4e9abcc3",
       "size": 96490204
     },
     "agy_cli_windows_x64.zip": {
       "version": "1.5.32",
-      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261216-2.41.1-1.5.32/agy_cli_windows_x64.zip",
+      "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261217-2.41.2-1.5.32/agy_cli_windows_x64.zip",
       "sha256": "cfeab00c4eea88fb5fbb96e5c74bf8c55aabe5059833376b2e35decdfeba4570",
       "size": 104903416
     }
