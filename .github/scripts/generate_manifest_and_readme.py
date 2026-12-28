@@ -14,6 +14,7 @@ def main() -> None:
     sync_date = os.environ["SYNC_DATE"]
     agy_desktop_ver = os.environ.get("AGY_DESKTOP_VER", "latest")
     agy_cli_ver = os.environ.get("AGY_CLI_VER", "latest")
+    claude_mac_ver = os.environ.get("CLAUDE_MAC_VER", "latest")
     codex_ver = os.environ.get("CODEX_VER", "latest")
 
     dist_dir = "dist"
@@ -36,6 +37,8 @@ def main() -> None:
                 ver = agy_desktop_ver
             elif fname.startswith("agy_cli_"):
                 ver = agy_cli_ver
+            elif fname == "Claude-Desktop-darwin-universal.dmg":
+                ver = claude_mac_ver
             elif fname.startswith("Codex-"):
                 ver = codex_ver
             assets[fname] = {

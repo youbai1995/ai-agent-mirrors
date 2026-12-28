@@ -69,7 +69,27 @@ jobs:
           # 3. Claude Desktop
           echo "==> Downloading Claude Desktop..."
           curl -fL --retry 3 -A "$UA" "https://claude.ai/api/desktop/win32/x64/msix/latest/redirect" -o "dist/Claude-Desktop-win32-x64.msix" || true
-          curl -fL --retry 3 -A "$UA" "https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect" -o "dist/Claude-Desktop-darwin-universal.dmg" || true
+
+          # macOS: resolve directly from Anthropic's official GCS CDN (RELEASES.json -> .dmg)
+          # to avoid Cloudflare bot challenges on claude.ai/api/desktop/.../redirect
+          CLAUDE_MAC_VER="latest"
+          CLAUDE_MAC_JSON=$(curl -fsSL -A "$UA" "https://downloads.claude.ai/releases/darwin/universal/RELEASES.json" || echo "{}")
+          CLAUDE_MAC_VER_PARSED=$(echo "$CLAUDE_MAC_JSON" | jq -r '.currentRelease // empty')
+          CLAUDE_MAC_ZIP_URL=$(echo "$CLAUDE_MAC_JSON" | jq -r --arg ver "$CLAUDE_MAC_VER_PARSED" '
+            (.releases // [])
+            | (map(select(.version == $ver)) + .)
+            | .[0].updateTo.url // empty
+          ')
+          if [ -n "$CLAUDE_MAC_ZIP_URL" ] && [[ "$CLAUDE_MAC_ZIP_URL" == https://downloads.claude.ai/releases/darwin/universal/*.zip ]]; then
+            CLAUDE_MAC_DMG_URL="${CLAUDE_MAC_ZIP_URL%.zip}.dmg"
+            [ -n "$CLAUDE_MAC_VER_PARSED" ] && CLAUDE_MAC_VER="$CLAUDE_MAC_VER_PARSED"
+            echo "Resolved Claude Desktop macOS ${CLAUDE_MAC_VER}: ${CLAUDE_MAC_DMG_URL}"
+            curl -fL --retry 3 -A "$UA" "$CLAUDE_MAC_DMG_URL" -o "dist/Claude-Desktop-darwin-universal.dmg" || true
+          fi
+          if [ ! -s "dist/Claude-Desktop-darwin-universal.dmg" ] || [ "$(stat -c%s "dist/Claude-Desktop-darwin-universal.dmg" 2>/dev/null || echo 0)" -lt 1048576 ]; then
+            rm -f "dist/Claude-Desktop-darwin-universal.dmg"
+            curl -fL --retry 3 -A "$UA" "https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect" -o "dist/Claude-Desktop-darwin-universal.dmg" || true
+          fi
 
           # 4. Codex Desktop
           echo "==> Downloading Codex Desktop..."
@@ -94,7 +114,7 @@ jobs:
               --notes "Automated official installer mirror bundle (${SYNC_DATE}). All binaries are untouched upstream vendor installers with original Authenticode / Apple Developer signatures."
           fi
 
-          export TAG SYNC_DATE AGY_DESKTOP_VER AGY_CLI_VER CODEX_VER
+          export TAG SYNC_DATE AGY_DESKTOP_VER AGY_CLI_VER CLAUDE_MAC_VER CODEX_VER
           python3 .github/scripts/generate_manifest_and_readme.py
 
           git config user.name "github-actions[bot]"
