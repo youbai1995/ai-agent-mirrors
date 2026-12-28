@@ -35,8 +35,8 @@
     "Claude-Desktop-win32-x64.msix": {
       "version": "latest",
       "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261228-2.43.1-1.6.4/Claude-Desktop-win32-x64.msix",
-      "sha256": "e15bd89b5847bfb37f310eea81508a768a30c9156756bf9a1e3d44b93942b6d9",
-      "size": 318793000
+      "sha256": "d41b74cd0b93b9f8919d581399c0afe092cf1f8c4299ca28ad8671b994b487d9",
+      "size": 318336453
     },
     "Codex-Desktop-darwin.dmg": {
       "version": "26.1218.6710.0",
