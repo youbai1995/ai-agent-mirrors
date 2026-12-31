@@ -27,16 +27,16 @@
       "size": 196003072
     },
     "Claude-Desktop-darwin-universal.dmg": {
-      "version": "20.10192.1",
+      "version": "20.12914.0",
       "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261231-2.43.1-1.6.7/Claude-Desktop-darwin-universal.dmg",
-      "sha256": "f2fcb11aa15379dc6f470998a32ec6eeaf8bc643d7e4f5587c3d02fcb9106299",
-      "size": 443431982
+      "sha256": "03913da6cdc3268b7ba709ea79d6b08cfdeabf86d4c7234d06f4f359c35fc92c",
+      "size": 445278288
     },
     "Claude-Desktop-win32-x64.msix": {
       "version": "latest",
       "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20261231-2.43.1-1.6.7/Claude-Desktop-win32-x64.msix",
-      "sha256": "1b29edc9c058b1694e31283b1aef43c3d00dcd07f87cfeb3c3998cc42c4d57db",
-      "size": 326129147
+      "sha256": "f92221bcb4a8caa5486ef46f45bcb6f1f2ddbe69d194074d80f08f4d16f8bac7",
+      "size": 327158108
     },
     "Codex-Desktop-darwin.dmg": {
       "version": "26.1218.14179.0",
