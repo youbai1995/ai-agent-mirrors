@@ -39,16 +39,16 @@
       "size": 327158108
     },
     "Codex-Desktop-darwin.dmg": {
-      "version": "26.1218.14179.0",
+      "version": "26.1218.20922.0",
       "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20270102-2.43.1-1.6.7/Codex-Desktop-darwin.dmg",
       "sha256": "49b33cadd2ec659b76352384f7ebd332a7ec7029663365a9f720f4a251d3b8d1",
       "size": 78575566
     },
     "Codex-Desktop-win32-x64.msix": {
-      "version": "26.1218.14179.0",
+      "version": "26.1218.20922.0",
       "url": "https://github.com/youbai1995/ai-agent-mirrors/releases/download/sync-20270102-2.43.1-1.6.7/Codex-Desktop-win32-x64.msix",
-      "sha256": "616b57398349bc3585363302bf6033517cb80a796fa4b2ee545b9415c12f2fd4",
-      "size": 855219759
+      "sha256": "515cc9837c407baac0d195c90e3396b3a464c5d051a933f851616a18eaa276df",
+      "size": 855246165
     },
     "agy_cli_linux_arm64.tar.gz": {
       "version": "1.6.7",
